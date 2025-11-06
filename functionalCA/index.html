@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login & Signup</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="tabs">
+      <button id="loginTab" class="active">Login</button>
+      <button id="signupTab">Signup</button>
+    </div>
+
+   <form id="loginForm" class="form active">
+  <h2>Login</h2>
+
+  <div class="input-group">
+    <i class="fa fa-envelope"></i>
+    <input type="email" placeholder="Email" required />
+  </div>
+
+  <div class="input-group password-group">
+    <i class="fa fa-lock"></i>
+    <input type="password" id="loginPassword" placeholder="Password" required />
+    <i class="fa fa-eye toggle-password" data-target="loginPassword"></i>
+  </div>
+
+  <label class="checkbox-label">
+    <input type="checkbox" id="rememberMe" />
+    Remember me
+  </label>
+
+  <button type="submit">Login</button>
+</form>
+
+<form id="signupForm" class="form">
+    <h2>Signup</h2>
+    <div class="input-group">
+        <i class="fa fa-user"></i>
+        <input type="text" placeholder="Username" required />
+    </div>
+
+    <div class="input-group">
+        <i class="fa fa-envelope"></i>
+        <input type="email" placeholder="Email" required />
+    </div>
+
+    <div class="input-group password-group">
+        <i class="fa fa-lock"></i>
+        <input type="password" id="signupPassword" placeholder="Password" required />
+        <i class="fa fa-eye toggle-password" data-target="signupPassword"></i>
+    </div>
+
+<div class="input-group password-group">
+  <i class="fa fa-lock"></i>
+  <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+  <i class="fa fa-eye toggle-password" data-target="confirmPassword"></i>
+</div>
+
+<div class="input-group">
+  <i class="fa fa-venus-mars"></i>
+  <select id="gender" required>
+    <option value="">Select gender</option>
+    <option value="male">Male</option>
+    <option value="female">Female</option>
+    <option value="nonbinary">Non-binary</option>
+    <option value="prefer_not_to_say">Prefer not to say</option>
+  </select>
+</div>
+        <div id="passwordFeedback"></div>
+      
+        <button type="submit">Signup</button>
+    </form>
+  </div>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
